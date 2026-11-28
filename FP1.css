@@ -44,7 +44,7 @@ div.position {
 
     font: inherit; 
     cursor: pointer; 
-    font-size: 30px;
+    font-size: 80px;
   }
 
   div.controls
@@ -73,5 +73,5 @@ div.position {
     color:rgb(255, 13, 0);
     -webkit-text-stroke: 1px #000000
 
-  }
+  };
 
