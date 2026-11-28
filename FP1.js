@@ -1,19 +1,10 @@
 //
 
-let counter=0;
-
-$("#butt-button").click( function(){
-    //what to do when the button is clicked
-    counter = counter + 1;
-    $("#butt-button").html("I was shamed " + counter + " times");
-
-});
-
 // jQuery returns a collection; [0] gets the audio element itself.
 let sound = $("#sound")[0];
 
 // .click(...) runs this function when Play is clicked.
-$("#play-button").click(function () {
+$("#play-button1").click(function () {
 
     if(sunglasses.duration > 0 && !sunglasses.paused){
         sunglasses.pause()
@@ -70,7 +61,7 @@ else { alarm.play()}
 
 
 // These events report the audio's state, not just a button click.
-$("#sound").on("playing", function () {
+$("#sunglasses").on("playing", function () {
     $("#status").text("Playing.");
 });
 $("#sound").on("pause", function () {
