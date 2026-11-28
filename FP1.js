@@ -15,10 +15,10 @@ let sound = $("#sound")[0];
 // .click(...) runs this function when Play is clicked.
 $("#play-button").click(function () {
 
-    if(sound.duration > 0 && !sound.paused){
-        sound.pause()
+    if(sunglasses.duration > 0 && !sunglasses.paused){
+        sunglasses.pause()
      }
-else { sound.play()}
+else { sunglasses.play()}
     //sound.play(); // Start or resume from the current position.
 });
 
