@@ -1,42 +1,33 @@
 //
 
-let counter=0;
-
-$("#butt-button").click( function(){
-    //what to do when the button is clicked
-    counter = counter + 1;
-    $("#butt-button").html("I was shamed " + counter + " times");
-
-});
-
 // jQuery returns a collection; [0] gets the audio element itself.
 let sound = $("#sound")[0];
 
 // .click(...) runs this function when Play is clicked.
-$("#play-button").click(function () {
+$("#play-button1").click(function () {
 
-    if(sound.duration > 0 && !sound.paused){
-        sound.pause()
+    if(sunglasses.duration > 0 && !sunglasses.paused){
+        sunglasses.pause()
      }
-else { sound.play()}
+else { sunglasses.play()}
     //sound.play(); // Start or resume from the current position.
 });
 
 $("#play-button2").click(function () {
 
-    if(aminor.duration > 0 && !aminor.paused){
-        aminor.pause()
+    if(marvel.duration > 0 && !marvel.paused){
+        marvel.pause()
      }
-else { aminor.play()}
+else { marvel.play()}
     //sound.play(); // Start or resume from the current position.
 });
 
 $("#play-button3").click(function () {
 
-    if(DKSCREAM.duration > 0 && !DKSCREAM.paused){
-        DKSCREAM.pause()
+    if(barbershop.duration > 0 && !barbershop.paused){
+        barbershop.pause()
         }
-else { DKSCREAM.play()}
+else { barbershop.play()}
 
  });
 
@@ -70,7 +61,7 @@ else { alarm.play()}
 
 
 // These events report the audio's state, not just a button click.
-$("#sound").on("playing", function () {
+$("#sunglasses").on("playing", function () {
     $("#status").text("Playing.");
 });
 $("#sound").on("pause", function () {
