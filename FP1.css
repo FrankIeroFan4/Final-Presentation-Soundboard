@@ -16,6 +16,8 @@ div.position {
 }
 
 
+
+
 * { box-sizing: border-box; }
 
  
@@ -24,12 +26,12 @@ div.position {
     margin: 0px; 
     padding: 0px; 
     font-family: Arial, sans-serif; 
-    color: #333;
+    color: #9668e1;
   
   };
 
   head
-   { margin: 24px; font-family: Arial, pixel-perfect; color: #333; background: rgb(238, 255, 6); }
+   { margin: 24px; font-family: Arial, pixel-perfect; color: #877eea; background: rgb(238, 255, 6); }
 
   body { margin: 0px; padding: 0px; font-family: Arial, sans-serif; color: #333;}
   p { line-height: 2.5; }
@@ -39,12 +41,13 @@ div.position {
     border: 1px solid #888; 
     background: #0f85df; 
 
-    border: 2px solid #e0c932; 
+    border: 10px solid #e0c932; 
     background: #0ae3e7; 
 
     font: inherit; 
     cursor: pointer; 
     font-size: 80px;
+    
   }
 
   div.controls
@@ -53,9 +56,7 @@ div.position {
      display: flex;
      flex-wrap: wrap;
      gap: 70px;
-
-    
-   
+     
   }
 
   #status
