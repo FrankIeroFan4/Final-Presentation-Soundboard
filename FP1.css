@@ -38,7 +38,7 @@ div.position {
   body { margin: 0px; padding: 0px; font-family: Arial, sans-serif; color: #333;}
   p { line-height: 2.5; }
   button 
-  { padding: 100px 100px; 
+  { padding: 15px ; 
     width: 100px;
     height: 100px;
     border: 1px solid #888; 
@@ -49,7 +49,8 @@ div.position {
 
     font: inherit; 
     cursor: pointer; 
-    font-size: 80px;
+    font-size: 20px;
+    border-radius: 10px;
   
   }
 
@@ -65,16 +66,44 @@ div.position {
   { margin-top: 24px;
 
    }
-
+.header {
+  position: relative;
+  text-align: center;
+  margin-top: 0;
+  padding-top: 15px;
+}
   h1 {
   font-family: "Silkscreen", sans-serif;
     text-align: center;
-    flex: 1;
+    
     font-weight: 700;
     font-style: normal;
     font-size: 50px;
     color:rgb(255, 13, 0);
-    -webkit-text-stroke: 1px #000000
+    -webkit-text-stroke: 1px #000000;
+    
 
   };
+  .gif {
+    position: relative;
+    width: 100%;
+    height:300px
+    
+  
+
+  }
+  .gif1{
+    position: absolute;
+    top: 20px;
+    left: 7%;
+    width: 345px;
+    height: auto;
+  }
+  .gif2{
+    position: absolute;
+    top: 20px;
+    right: 7%;
+    width: 345px;
+    height: auto;
+  }
 
