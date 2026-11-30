@@ -15,19 +15,19 @@ else { sunglasses.play()}
 
 $("#play-button2").click(function () {
 
-    if(aminor.duration > 0 && !aminor.paused){
-        aminor.pause()
+    if(marvel.duration > 0 && !marvel.paused){
+        marvel.pause()
      }
-else { aminor.play()}
+else { marvel.play()}
     //sound.play(); // Start or resume from the current position.
 });
 
 $("#play-button3").click(function () {
 
-    if(DKSCREAM.duration > 0 && !DKSCREAM.paused){
-        DKSCREAM.pause()
+    if(barbershop.duration > 0 && !barbershop.paused){
+        barbershop.pause()
         }
-else { DKSCREAM.play()}
+else { barbershop.play()}
 
  });
 
