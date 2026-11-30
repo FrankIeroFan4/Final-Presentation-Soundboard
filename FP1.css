@@ -94,16 +94,16 @@ div.position {
   }
   .gif1{
     position: absolute;
-    top: 20px;
+    top: 0.1px;
     left: 7%;
     width: 345px;
     height: auto;
   }
   .gif2{
     position: absolute;
-    top: 20px;
+    top: 0.1px;
     right: 7%;
-    width: 345px;
+    width: 350px;
     height: auto;
   }
 
