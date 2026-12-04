@@ -13,6 +13,7 @@ div.position {
   margin: 0;
   padding: 0;
   position: fixed;
+  z-index: 10;
   
    
 }
@@ -87,16 +88,18 @@ div.position {
   }
   .gif1{
     position: absolute;
-    top: 0.1px;
-    left: 7%;
-    width: 345px;
+    top: -60px;
+    left: 7.5%;
+    width: 455px;
     height: auto;
+    z-index: 1;
   }
   .gif2{
     position: absolute;
-    top: 0.1px;
-    right: 7%;
-    width: 350px;
+    top: -60px;
+    right: 8.5%;
+    width: 455px;
     height: auto;
+    z-index: 1;
   }
 
