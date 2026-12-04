@@ -56,6 +56,27 @@ $("#play-button6").click(function () {
         }
 else { alarm.play()}
 
+$("#play-button9").click(function () {
+
+    if(johnpork.duration > 0 && !johnpork.paused){
+        johnpork.pause()
+        }
+else { johnpork.play()}
+
+$("#play-button10").click(function () {
+
+    if(bang.duration > 0 && !bang.paused){
+        bang.pause()
+        }
+else { bang.play()}
+
+$("#play-button11").click(function () {
+
+    if(stairway.duration > 0 && !stairway.paused){
+        stairway.pause()
+        }
+else { stairway.play()}
+
 });
 
 
