@@ -7,7 +7,7 @@ div.position {
   
   
   min-height: 855px;
-  width: 1000px;
+  width: 1500px;
   border: 10px solid #000000;
   border-radius: 400px;
   box-sizing: border-box;
@@ -15,7 +15,8 @@ div.position {
   padding: 0;
   position: absolute;
   z-index: 10;
-  width: fit-content;
+   
+
   
    
 }
@@ -34,12 +35,12 @@ div.position {
   p { line-height: 2.5; }
   button 
   { padding: 15px ; 
-    width: 100px;
-    height: 100px;
+    width: 160px;
+    height: 160px;
     border: 1px solid #888; 
     background: #000000; 
 
-    border: 10px solid #e0c932; 
+    border: 7px solid #e0c932; 
     background: #0ae3e7; 
 
     font: inherit; 
@@ -49,12 +50,19 @@ div.position {
   
   }
 
-  div.controls
-  {   
-     position: relative;
+  .firstrow{   
+     position: absolute;
      display: flex;
-     flex-wrap: wrap;
-     gap: 70px;
+     gap: 12px;
+     height: 500px;
+  }
+  .secondrow{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    top: 655px;
+    left: 12%;
   }
 
   #status
