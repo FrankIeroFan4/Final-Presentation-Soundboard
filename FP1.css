@@ -116,3 +116,11 @@ div.position {
     z-index: 1;
   }
 
+.avatar{
+position: relative;
+top: -20px;
+height: 120%;
+width: 130%;
+
+}
+  

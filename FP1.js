@@ -82,6 +82,14 @@ else { stairway.play()}
 
 });
 
+$("#play-button12").click(function () {
+
+    if(aminor.duration > 0 && !aminor.paused){
+        aminor.pause()
+        }
+else { aminor.play()}
+
+});
 
 
 // These events report the audio's state, not just a button click.
