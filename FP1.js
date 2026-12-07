@@ -47,7 +47,7 @@ else { spongebob.play()}
         }
 else { heaven.play()}
 
-    });
+});
 
 $("#play-button6").click(function () {
 
@@ -55,6 +55,7 @@ $("#play-button6").click(function () {
         alarm.pause()
         }
 else { alarm.play()}
+});
 
 $("#play-button9").click(function () {
 
@@ -62,6 +63,7 @@ $("#play-button9").click(function () {
         johnpork.pause()
         }
 else { johnpork.play()}
+});
 
 $("#play-button10").click(function () {
 
@@ -69,6 +71,7 @@ $("#play-button10").click(function () {
         bang.pause()
         }
 else { bang.play()}
+});
 
 $("#play-button11").click(function () {
 
