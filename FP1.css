@@ -37,10 +37,10 @@ div.position {
   { padding: 15px ; 
     width: 160px;
     height: 160px;
-    border: 1px solid #888; 
+    border: 2px solid #888; 
     background: #000000; 
 
-    border: 7px solid #e0c932; 
+    border: 11px solid #e224dc; 
     background: #0ae3e7; 
 
     font: inherit; 
@@ -118,9 +118,31 @@ div.position {
 
 .avatar{
 position: relative;
-top: -20px;
-height: 120%;
-width: 130%;
+top: -17px;
+right: 20px;
+height: 130%;
+width: 135%;
 
 }
-  
+.chief {
+position: relative;
+top: -18px;
+right: 20px;
+height: 130%;
+width: 135%;
+
+}
+.sleigh {
+position: relative;
+top: -18px;
+right: 20px;
+height: 130%;
+width: 135%;
+}
+.angel{
+position: relative;
+top: -18px;
+right: 20px;
+height: 130%;
+width: 135%;
+}
