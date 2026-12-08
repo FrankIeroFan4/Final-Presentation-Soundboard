@@ -159,14 +159,15 @@ height: 130%;
 width: 135%;
 }
 
-<<<<<<< HEAD
+
 .bowie{
 position: relative;
 top: -18px;
 right: 20px;
 height: 130%;
 width: 135%;
-=======
+}
+
 .bladee{
   position: relative;
   top: -18px;
@@ -174,6 +175,7 @@ width: 135%;
   height: 130%;
   width: 135%;
 }
+
 .panda{
   position: relative;
   top: -18px;
@@ -181,11 +183,11 @@ width: 135%;
   height: 130%;
   width: 135%;
 }
+
 .kreay{
   position: relative;
   top: -18px;
   right: 20px;
   height: 130%;
   width: 135%;
->>>>>>> 8319e52caad5741f9a12c9de784c93c3f5e37b86
 }
