@@ -51,10 +51,10 @@ else { heaven.play()}
 
 $("#play-button6").click(function () {
 
-    if(alarm.duration > 0 && !alarm.paused){
-        alarm.pause()
+    if(bowie.duration > 0 && !bowie.paused){
+        bowie.pause()
         }
-else { alarm.play()}
+else { bowie.play()}
 });
 
 $("#play-button7").click(function () {
