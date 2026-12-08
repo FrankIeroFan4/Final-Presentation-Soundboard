@@ -116,14 +116,9 @@ div.position {
     z-index: 1;
   }
 
-.avatar{
-position: relative;
-top: -17px;
-right: 20px;
-height: 130%;
-width: 135%;
 
-}
+
+
 .chief {
 position: relative;
 top: -18px;
@@ -139,7 +134,16 @@ right: 20px;
 height: 130%;
 width: 135%;
 }
+
 .angel{
+position: relative;
+top: -18px;
+right: 20px;
+height: 130%;
+width: 135%;
+}
+
+.moz{
 position: relative;
 top: -18px;
 right: 20px;

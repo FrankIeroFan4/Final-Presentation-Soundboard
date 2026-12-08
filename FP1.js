@@ -57,6 +57,14 @@ $("#play-button6").click(function () {
 else { alarm.play()}
 });
 
+$("#play-button7").click(function () {
+
+    if(moz.duration > 0 && !moz.paused){
+        moz.pause()
+        }
+else { moz.play()}
+});
+
 $("#play-button9").click(function () {
 
     if(johnpork.duration > 0 && !johnpork.paused){
