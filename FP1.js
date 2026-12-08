@@ -83,10 +83,10 @@ else { johnpork.play()}
 
 $("#play-button10").click(function () {
 
-    if(bang.duration > 0 && !bang.paused){
-        bang.pause()
+    if(bangbang.duration > 0 && !bangbang.paused){
+        bangbang.pause()
         }
-else { bang.play()}
+else { bangbang.play()}
 });
 
 $("#play-button11").click(function () {
