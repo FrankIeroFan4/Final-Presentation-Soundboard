@@ -33,19 +33,19 @@ else { barbershop.play()}
 
 $("#play-button4").click(function () {
 
-    if(spongebob.duration > 0 && !spongebob.paused){
+    if(bladee.duration > 0 && !bladee.paused){
         spongebob.pause()
         }
-else { spongebob.play()}
+else { bladee.play()}
 
  });
 
  $("#play-button5").click(function () {
 
-    if(heaven.duration > 0 && !heaven.paused){
-        heaven.pause()
+    if(panda.duration > 0 && !panda.paused){
+        panda.pause()
         }
-else { heaven.play()}
+else { panda.play()}
 
 });
 
@@ -100,10 +100,10 @@ else { stairway.play()}
 
 $("#play-button12").click(function () {
 
-    if(aminor.duration > 0 && !aminor.paused){
-        aminor.pause()
+    if(kreay.duration > 0 && !kreay.paused){
+        kreay.pause()
         }
-else { aminor.play()}
+else { kreay.play()}
 
 });
 
